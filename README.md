@@ -32,7 +32,7 @@ This skill provides information, not tax, legal or financial advice. Confirm tax
 
 ## Installation
 
-**Claude apps (claude.ai, desktop):** download the `kdp-self-publishing` folder as a ZIP and upload it under Settings, Capabilities, Skills (or the equivalent in your plan).
+**Claude apps (claude.ai, desktop):** download [kdp-self-publishing.zip](https://github.com/wazzaisgr8/kdp-self-publishing/raw/main/kdp-self-publishing.zip) and upload it under Settings, Capabilities, Skills (or the equivalent in your plan).
 
 **Claude Code:** copy the folder into your skills directory:
 
@@ -47,7 +47,8 @@ Then ask Claude something like "Help me get my book ready for KDP" or "Work out 
 
 ```
 kdp-self-publishing/
-  SKILL.md        The skill itself
+  SKILL.md                The skill itself
+kdp-self-publishing.zip   The same skill, packaged for upload to the Claude apps
 README.md
 LICENSE
 ```
